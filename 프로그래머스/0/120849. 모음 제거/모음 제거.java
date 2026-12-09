@@ -9,7 +9,6 @@ class Solution {
                 answer += c;
             }
         }
-        
         return answer;
     }
 }
